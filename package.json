@@ -14,6 +14,7 @@
     "db:up": "docker compose up -d",
     "db:down": "docker compose down",
     "db:reset": "docker compose down -v && docker compose up -d",
+    "db:setup": "docker compose up -d --wait && pnpm db:migrate:infisical && pnpm db:seed",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:migrate:infisical": "infisical run --env=dev --path=/ -- pnpm db:migrate",

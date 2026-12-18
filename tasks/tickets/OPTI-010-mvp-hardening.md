@@ -28,6 +28,6 @@
 - [ ] Manual privacy and responsive-browser checklist passes.
 - [ ] `staging` is documented as ready for promotion to `main`.
 
-**Dependencies:** OPTI-009
+**Dependencies:** OPTI-004, OPTI-007, OPTI-008
 **Estimated scope:** Medium
 **Likely areas:** tests, error handling, security/configuration, README
