@@ -58,8 +58,7 @@ Generation contract
 | OPTI-006 | Account master resume experience | Users can create and edit saved source text | OPTI-005 |
 | OPTI-007 | Unified account generation | Returning users tailor from saved source text | OPTI-003, OPTI-006 |
 | OPTI-008 | PDF export quality | Both modes download a dependable PDF | OPTI-004, OPTI-007 |
-| OPTI-009 | Product UI refinement | Complete workflow uses the sky design system | OPTI-004, OPTI-007, OPTI-008 |
-| OPTI-010 | MVP hardening and release | Privacy, failure handling, and both paths verified | OPTI-009 |
+| OPTI-010 | MVP hardening and release | Privacy, failure handling, and both paths verified | OPTI-004, OPTI-007, OPTI-008 |
 
 Detailed tickets live in [`tasks/tickets`](./tickets/).
 
