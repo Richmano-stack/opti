@@ -120,6 +120,7 @@ Open [http://localhost:3000](http://localhost:3000).
 | `pnpm db:up` | Start local PostgreSQL with Docker Compose |
 | `pnpm db:down` | Stop local PostgreSQL |
 | `pnpm db:reset` | Delete and recreate the local PostgreSQL volume |
+| `pnpm db:setup` | Start PostgreSQL, wait until healthy, run migrations, and seed local test users |
 | `pnpm db:generate` | Generate a Drizzle migration |
 | `pnpm db:migrate:infisical` | Apply migrations with Infisical's `dev` variables |
 | `pnpm db:seed` | Create or refresh local test users through Infisical |
